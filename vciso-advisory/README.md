@@ -1,5 +1,5 @@
-# Your advisory deck, explained from zero
+# India compliance services, explained from zero
 
-Beginner lesson based on the supplied vCISO advisory deck, for Perimattic service development, with three animated concepts, a detailed reading guide, dictionary, practice and quiz. Sources reviewed 30 November 2026. Built with GrowthX teach: https://github.com/GrowthX-Club/teach
+Beginner lesson based on two supplied decks, for learning about Indian security and compliance services. Includes three animated concepts, a detailed reading guide, primary source links, slide clarifications, dictionary, practice and quiz. Sources reviewed 2 December 2026. Built with GrowthX teach: https://github.com/GrowthX-Club/teach
 
-Service/pricing/customer examples are hypotheses and illustrations. No qualifications or legal compliance are established by completing this lesson. No personal data, drafts or account credentials are published.
+Market figures are forecasts; recommendations are hypotheses. This lesson does not establish legal compliance, auditor qualifications or a guaranteed assessment result. No raw presentation, personal data, drafts or account credentials are published.
